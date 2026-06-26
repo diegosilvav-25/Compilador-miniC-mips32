@@ -1,0 +1,6 @@
+int edad = 18;
+if (edad >= 18) {
+    print 1;
+} else {
+    print 0;
+}
